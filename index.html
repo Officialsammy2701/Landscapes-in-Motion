@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link rel="stylesheet" href="style.css" />
+    <script src="https://cdn.jsdelivr.net/npm/vue@2/dist/vue.js"></script>
+    <script src="app.js" defer></script>
+
+    <title>Landscapes in Motion</title>
+  </head>
+  <body>
+    <section id="header" class="hero">
+      <h1 class="title">Nature in <span>Focus</span></h1>
+      <p class="subtitle">
+        Hover to explore immersive landscapes brought to life through depth and motion.
+      </p>
+    </section>
+    <div id="app" class="card-container">
+      <card
+        data-image="https://images.unsplash.com/photo-1610188368429-4ffcdbc9bf7c?auto=format&fit=crop&w=1000&q=80&dpr=2"
+      >
+        <h1 slot="header">Canyons</h1>
+        <p slot="content">
+          Stone hallways where the river used to sing its name.
+        </p>
+      </card>
+      <card
+        data-image="https://plus.unsplash.com/premium_photo-1676517030094-3a49a6d598e6?auto=format&fit=crop&w=1200&q=80&dpr=2"
+      >
+        <h1 slot="header">Beaches</h1>
+        <p slot="content">
+          A golden threshold where the sea meets eternal silence.
+        </p>
+      </card>
+      <card
+        data-image="https://images.unsplash.com/photo-1506193503569-d57d2a678510?auto=format&fit=crop&w=1200&q=80&dpr=2"
+      >
+        <h1 slot="header">Trees</h1>
+        <p slot="content">
+          Living bridges reaching to drink light and exhale life.
+        </p>
+      </card>
+      <card
+        data-image="https://plus.unsplash.com/premium_photo-1689523816467-72b201b413e2?auto=format&fit=crop&w=1200&q=80&dpr=2"
+      >
+        <h1 slot="header">Lakes</h1>
+        <p slot="content">
+          Liquid mirrors where the sky rests in the earth's palm.
+        </p>
+      </card>
+    </div>
+  </body>
+</html>
